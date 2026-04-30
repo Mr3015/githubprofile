@@ -1,9 +1,8 @@
-# Hi there, I'm Mr3015 👋
+# My name is Martin Ravnberg
 
-I'm a passionate software developer who loves building things for the web and exploring new technologies.
+I'm a hobby software developer, building things for the web and exploring new technologies.
 
-- 🔭 I'm currently working on personal and open-source projects
+- 🔭 I'm currently working on projects related to it.gruppen NHHS
 - 🌱 I'm always learning and improving my skills
-- 💬 Ask me about anything tech-related
-- 📫 How to reach me: via GitHub issues or discussions
-- ⚡ Fun fact: I enjoy solving challenging problems one commit at a time
+- 📊 Currently learning Flask, SQL and web-development
+- 📫 How to reach me: martin.ravnberg@gmail.com
